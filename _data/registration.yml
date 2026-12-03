@@ -1,0 +1,57 @@
+###############
+# Registration
+###############
+
+# include "$" in all "cost" strings, makes templates cleaner
+
+conference:
+  # "show" means display information on the home page and /general-info/attend
+  show: false
+  url: https://concentracms.regfox.com/code4lib-2026
+  start-date: '2026-01-14'
+  start-time: 'noon EST / 9 a.m. PST'
+  end-date: '2026-02-10'
+  cancellation-date: '2025-02-10'
+  # "open" means people can register
+  open: true
+  cost: '$425'
+  late-cost: '$500'
+  workshop-half-day-cost: '$50'
+  workshop-full-day-cost: '$100'
+  limited-capacity: true
+  waitlist: false
+
+workshop-only:
+  # "show" only toggles the display of info in the registration bullets on the general-info/attend page
+  show: true
+  # "show-button" only affects button on /general-info/attend (useful in main conf is sold out)
+  show-button: false
+  undecided: false
+  undecided-text: "Depending on availability, Workshop-ONLY registration may open at the beginning of May."
+  url:
+  # workshop-only registration cost may differ from workshop registration with general registration
+  half-day-cost: '$75'
+  full-day-cost: '$150'
+  start-date: 2026-01-26
+  end-date: 2026-02-09
+
+t-shirt-only:
+  show: true
+  start-date: '2026-01-14'
+  cost: '$29'
+  # should be one or the other: have to purchase by last-date or cost changes after late-date
+  last-date: '2025-02-10'
+  # late-date: ''
+  # late-cost: ''
+
+childcare:
+  # "show" toggles the child care entry on /general-info/attend, under 'Additional Information' heading
+  show: false
+  # distinct from `show: false` in that we _know_ we won't be able to offer childcare
+  no-childcare:
+  no-childcare-text:
+  full-day-cost:
+  half-day-cost:
+  end-date:
+
+reception-plus-one-cost:

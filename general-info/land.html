@@ -1,0 +1,14 @@
+---
+layout: secondary-nav
+title: Land Acknowledgment
+nav: general-info
+active: Land Acknowledgment
+---
+<section class="general-info">
+  <h2 id="land">Land Acknowledgement</h2>
+  {% if site.data.conf.land-acknowledgement %}
+    <p>{{ site.data.conf.land-acknowledgement }}</p>
+  {% else %}
+    <p>The indigenous land acknowledgement will go here.</p>
+  {% endif %}
+</section>

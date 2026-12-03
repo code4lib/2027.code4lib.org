@@ -1,0 +1,8 @@
+url: http://2026.code4lib.org
+permalink: /:categories/:title
+exclude: [vendor]
+repository: code4lib/2026.code4lib.org
+future: true
+timezone: America/New_York
+sass:
+  sass_dir: assets/_scss

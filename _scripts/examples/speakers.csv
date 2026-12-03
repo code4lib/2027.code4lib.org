@@ -1,0 +1,5 @@
+name,pronouns,position-title,institution,bio,slack,image_url,image_alt
+Jane Smith,she/her,Senior Librarian,State University,This image download will fail,jane_smith,https://example.com/photos/jane-smith.jpg,Missing image so alt text is irrelevant
+John Davis,he/him,Systems Administrator,City Library,Infrastructure and network specialist,,,
+Maria Garcia,they/them,Metadata Coordinator,County Archives,Experienced in cataloging and metadata standards,maria.garcia,,
+Nikko Stevens,they/them,,Arizona State University,This uses an image from a prior year keynote that's unlikely to either be offline or present in the current repo,,https://2025.code4lib.org/assets/img/keynotes/nikko-stevens.jpg,Nikko's photo
