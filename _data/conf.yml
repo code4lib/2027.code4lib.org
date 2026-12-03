@@ -82,13 +82,13 @@ state: 'PA'
 land-acknowledgement:
 
 venue:
-  name: Marriott Old City
+  name: TBD
   # TODO values below
-  street: "One Dock Street"
-  postal-code: 19106
-  image: marriott-old-city.jpg
-  image_alt: "Photograph of the Marriott Old City hotel, with a circular driveway and sidewalk leading to a set of doors under an awning"
-  image_title: Marriott Old City
+  street: 
+  postal-code: 
+  image: 
+  image_alt: 
+  image_title: 
   note:
   hotel:
     show: false
@@ -168,7 +168,7 @@ slides:
 
 closed-captioning:
   # name of captioning company
-  service: 1CapApp
+  service: 
 #  Commenting allows the next year's crew to see what these values were.
 #   url: https://2020archive.1capapp.com/event/code4lib/
   url: 
