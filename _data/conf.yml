@@ -2,10 +2,10 @@
 # "Global" Vars
 ###################
 
-year: 2026
-hashtag: 'c4l26'
-location: 'Philadelphia, Pennsylvania'
-timezone: 'Eastern'
+year: 2027
+hashtag: 'c4l27'
+location: 'Minneapolis, Minnesota'
+timezone: 'Central'
 search: false
 online-only-conference: false
 welcome-message:
@@ -16,9 +16,9 @@ catchline:
 # Hero
 ###########################
 # Place hero image in /assets/img/theme-images/. Includes optional webp format.
-hero-image-filename: 'phillyscape.jpg'
-hero-image-source: 'Photo courtesy of Shaun Ellis'
-hero-image-alt: "Photo of the Philadelphia skyline."
+hero-image-filename: ''
+hero-image-source: ''
+hero-image-alt: ""
 
 image-attributions:
  - attribution:
@@ -34,11 +34,11 @@ image-attributions:
 # These booleans affect the main menu links in the ways described below, as well
 # as displays in a few other places.
 # if true Speakers link -> /speakers/, if false -> /speakers/past-keynotes
-have-talks: true
-have-workshops: true
+have-talks: false
+have-workshops: false
 # if true Schedule link -> /schedule/, if false -> /schedule/timeline
-have-schedule: true
-have-schedule-details: true
+have-schedule: false
+have-schedule-details: false
 have-menus: false
 
 # day 0 = dummy day so JS indexing can line up with human-readable semantics of which day of the conference something is happening
@@ -46,27 +46,27 @@ have-menus: false
 # schedule is taken from schedule.yml, so be careful to make sure that they agree.
 days:
   - weekday: Sunday
-    date: March 1st
+    date: May 2nd
     # date in a form that JS Date() constructor understands
-    date-data: 2026-03-01T23:59
+    date-data: 2027-05-02T23:59
   - weekday: Monday
-    date: March 2nd
-    date-data: 2026-03-02T23:59
-    time: 9:30AM to 5:15PM
+    date: May 3rd
+    date-data: 2027-05-03T23:59
+    time: 9:00AM to 5PM
+    workshops: true
   - weekday: Tuesday
-    date: March 3rd
-    date-data: 2026-03-03T23:59
-    time: 9AM to 5:35PM
+    date: May 4th
+    date-data: 2027-05-04T23:59
+    time: 9AM to 5PM
   - weekday: Wednesday
-    date: March 4th
-    date-data: 2026-03-04T23:59
-    time: 9AM to 12:45PM
+    date: May 5th
+    date-data: 2027-05-05T23:59
+    time: 9AM to 5PM
     posters: true
   - weekday: Thursday
-    date: March 5th
-    date-data: 2026-03-05T23:59
-    time: 9AM to 4:30PM
-    workshops: true
+    date: May 6th
+    date-data: 2027-05-06T23:59
+    time: 9AM to 1:30PM
 schedule-note:
 
 ####################
@@ -82,32 +82,32 @@ state: 'PA'
 land-acknowledgement:
 
 venue:
-  name: Marriott Old City
+  name: TBD
   # TODO values below
-  street: "One Dock Street"
-  postal-code: 19106
-  image: marriott-old-city.jpg
-  image_alt: "Photograph of the Marriott Old City hotel, with a circular driveway and sidewalk leading to a set of doors under an awning"
-  image_title: Marriott Old City
+  street: 
+  postal-code: 
+  image: 
+  image_alt: 
+  image_title: 
   note:
   hotel:
-    show: true
-    name: Marriott Old City
-    cost: $199
-    tax-rate: "16.37%"
+    show: false
+    name: 
+    cost: 
+    tax-rate: 
     cost-cutoff-date:
-    reserved-room-block: true
+    reserved-room-block: false
     link:
     multiple-hotels: false
     multiple-hotels-map:
     note:
     hotel-options:
-      - name: Marriott Old City
-        street: One Dock Street
-        city-state: Philadelphia, PA
-        postal-code: 19106
-        phone: 215-238-6000
-        website: https://www.marriott.com/en-us/hotels/phlmo-philadelphia-marriott-old-city/overview/
+      - name: 
+        street: 
+        city-state: 
+        postal-code: 
+        phone: 
+        website: 
         warning: Please see the registration link in your confirmation email.
 
 
@@ -145,7 +145,7 @@ anonymous-form: 'https://css4csv.clir.org/anonymous-incident-report-form/'
 # - post:   for after the conference is over
 #
 ####################
-homepage-display: post
+homepage-display: pre
 # Other changes needed to change state (may not be exhaustive):
 # * closed-captioning.url
 # * game-night.sign-up-url
@@ -153,13 +153,13 @@ homepage-display: post
 # * diy-social.show
 
 livestream:
-  show: true
+  show: false
   button-label: 'Livestream'
   url: 'https://www.youtube.com/c/Code4Lib'
 
 slides:
   # show = display link below on home page
-  show: true
+  show: false
   label: 'Code4Lib Zenodo Community'
   url: 'https://zenodo.org/communities/code4lib/'
   # These are not used on the site anywhere
@@ -168,13 +168,13 @@ slides:
 
 closed-captioning:
   # name of captioning company
-  service: 1CapApp
+  service: 
 #  Commenting allows the next year's crew to see what these values were.
 #   url: https://2020archive.1capapp.com/event/code4lib/
   url: 
 
 workshops:
-  show: true
+  show: false
   location:
 
 # Peri display descriptions and titles
@@ -215,7 +215,7 @@ peri:
 # Sponsors
 ###########
 # If false, hides sponsors link in navigation and footer
-show-sponsors: true
+show-sponsors: false
 # Toggles whether prospectus button displays on homepage and sponsor pages
 sponsor-buttons: false
 # if true, the nav/footer links go to /prospectus/ instead of /sponsors/
@@ -224,10 +224,10 @@ sponsors-links-to-prospectus: false
 # URL to document
 prospectus-document:
 sponsor-btn-link: https://www.concentra-cms.com/c4l26sponsorreg.html#/
-show-sponsorship-details: true
+show-sponsorship-details: false
 # displays assets/img/sponsors/chart-general.png and chart-dai.png
 # at bottom of prospectus, see 2025 for example
-show-sponsorship-charts: true
+show-sponsorship-charts: false
 
 ##########
 # !!!NOTE!!! All 'end-date' vars should be in the following format: YYYY-MM-DD
@@ -240,7 +240,7 @@ show-sponsorship-charts: true
 
 keynote-proposals:
   show: false
-  submission-form: 'https://wiki.code4lib.org/2026_Keynote_Speakers_Nominations'
+  submission-form: 'https://wiki.code4lib.org/2027_Keynote_Speakers_Nominations'
   end-date: '2025-10-24'
 
 workshop-proposals:
@@ -261,7 +261,7 @@ panel-proposals:
 poster-proposals:
   show: false
   submission-form: 'https://forms.gle/9MVoUQdzitYmjDxz7'
-  end-date: '2026-02-02'
+  end-date: '2027-02-02'
 
 shirt-proposals:
   show: false
@@ -318,92 +318,60 @@ diy-social:
   show: false
 
 newcomer-dinner:
-  show: true
+  show: false
   description: 'The Newcomer Dinner is an opportunity for veterans of the code4lib conference to meet and welcome first-timers. Attendees sign up to join others for dinner as a gentle introduction to the code4lib conference.'
 #  Commenting allows the next year's crew to see what these values were.
 #  signup-url: 'https://docs.google.com/document/d/11Ay8FLbKXEbYNiiu64t3IUgIlAMbPbWwe_5TV1XegL4/edit?usp=sharing'
-#  signup-button-text: 'Code4Lib 2026 Newcomer Dinner Information and Sign Up'
+#  signup-button-text: 'Code4Lib 2027 Newcomer Dinner Information and Sign Up'
   sign-up-url: ''
   sign-up-button-text: ''
-  date: '2026-03-02'
+  date: '2027-03-02'
   time: '6pm or later'
   link: '/general-info/social/#newcomer-dinner'
 
 morning-run:
-  show: true
+  show: false
   location: 'Meet in the lobby.'
   description: "Jog4lib! Walk, jog, or run around historic Philadelphia."
   contact: '@gluejar'
-  date: '2026-03-04'
+  date: '2027-03-04'
   time: '7:00AM'
 
 reception:
-  show: true
-  venue: 'Buffalo Billiards'
-  street: '118 Chestnut Street'
-  city-state: 'Philadelphia, PA'
-  postal-code: '19106'
-  phone: '215.574.7665'
-  image: buffalo-billiards-down-back-vip.jpg
-  image_alt: 'View of the downstairs VIP room inside Buffalo Billiards of Philadelphia'
-  image_title: 'Frick Taylor Commons'
+  show: false
+  venue: 
+  street: 
+  city-state: 
+  postal-code: 
+  phone: 
+  image:
+  image_alt: 
+  image_title: 
   contact:
   floorplans:
-  date: '2026-03-3'
-  times: '6PM to 8PM'
-  shuttle: 'Buffalo Billiards is 0.2 miles — about a 5 minute walk — from the hotel'
-  special-notes: 'We will be in a VIP room reserved for us downstairs. There are 2 shuffleboards and 1 pool table. <strong>All food and drinks are on your own.</strong>
-There is a limited menu that doesn’t look to be restriction-friendly, so plan accordingly.
-Happy hour drink specials until 8pm; see <a href="https://www.buffalobilliardsphilly.com/">their website</a> for more information.'
+  date: 
+  times: 
+  shuttle: 
+  special-notes: 
 
 tours:
   show: false
   date: '2025-03-12'
   time: '2PM to 5PM'
   tours:
-    - name: 'Campus Tour (2pm)'
-      date: '2025-03-12'
-      time: '2pm'
-      location: 'In front of the <a href="https://maps.app.goo.gl/uNBrDzcC8ePni2Sa9">Friend Center</a>'
-      sign-up-url: https://docs.google.com/forms/d/e/1FAIpQLScy4oEFs2R1uLk2MYQDw8IWZ-cLf7KRVYZYXcagUcolrut8fA/viewform
-      sign-up-button-text: 'Sign Up (2pm)'
-    - name: '<s>Lewis Library (3pm)</s> FULL'
-      date: '2025-03-12'
-      time: '3pm'
-      location:
+    - name: 
+      date: 
+      time: 
+      location: 
       sign-up-url:
-      sign-up-button-text:
-    - name: '<s>Digital Imaging Studio, Firestone (3pm)</s> FULL'
-      date: '2025-03-12'
-      time: '3pm'
-      location:
-      sign-up-url:
-      sign-up-button-text:
-    - name: '<s>Digital Imaging Studio, Firestone (4pm)</s> FULL'
-      date: '2025-03-12'
-      time: '4pm'
-      location:
-      sign-up-url:
-      sign-up-button-text:
-    - name: '<s>Firestone Library (3pm)</s> FULL'
-      date: '2025-03-12'
-      time: '3pm'
-      location:
-      sign-up-url:
-      sign-up-button-text:
-    - name: '<s>Firestone Library (4pm)</s> FULL'
-      date: '2025-03-12'
-      time: '4pm'
-      location:
-      sign-up-url:
-      sign-up-button-text:
+      sign-up-button-text: 
 
 game-night:
-  show: true
-  date: '2026-03-03'
+  show: false
+  date: '2027-03-03'
   time: '7PM'
-  location: 'Marriott Old City Lobby'
-  description: 'Join fellow Code4Libers at Game Night! Hotel bar and food service is available.'
+  location: 
+  description: 
   event-url: ''
   event-url-button-text: 'Sign Up'
 #  Commenting allows the next year's crew to see what these values were.
@@ -427,7 +395,7 @@ volunteer-call:
 
 volunteer-committee:
   show: false
-  url: 'https://wiki.code4lib.org/Code4Lib_2026_Conference_Committees'
+  url: 'https://wiki.code4lib.org/Code4Lib_2027_Conference_Committees'
 
 volunteer-dutyoff:
   show: false
@@ -436,8 +404,8 @@ volunteer-dutyoff:
 
 # for volunteers during conference like MCs, mic-minders, etc.
 volunteer-onsite:
-  show: true
-  url: https://wiki.code4lib.org/Code4Lib_2026_Conference_Volunteers
+  show: false
+  url: https://wiki.code4lib.org/Code4Lib_2027_Conference_Volunteers
   end-date:
 
 ################
@@ -446,10 +414,10 @@ volunteer-onsite:
 
 criteria:
   # if you have this year's eligibility requirements, show criteria section on general-info/scholarships
-  show: true
+  show: false
 
 angel-fund:
-  show: true
+  show: false
   # whether to show the "donation thermometer"
   # NOTE: chart <iframe> needs to be added to angel-fund.html
   thermometer: false
@@ -460,24 +428,24 @@ diversity-scholarship-applications:
   url: '/general-info/scholarships#how-to-apply'
   url-text: 'How to Apply'
   end-day: 'Friday'
-  end-date: 'January 9th, 2026'
+  end-date: 'January 9th, 2027'
   end-time: '11:59 PM PST'
-  notification-date: 'January 26, 2026'
+  notification-date: 'January 26, 2027'
   apply-url: 'https://docs.google.com/forms/d/14zXCal3eTLgxrfTFRy19rcIUHTs8Q_WYaQLFDne8GP8'
-  committee-wiki-url: 'https://wiki.code4lib.org/2026_Scholarship_Documents'
+  committee-wiki-url: 'https://wiki.code4lib.org/2027_Scholarship_Documents'
   max-scholarship-award: '1500'
   max-international-award: '3000'
 
 # show sponsors for diversity scholarships on general-info/scholarships
 diversity-scholarship-sponsors:
-  seeking: true
-  show: true
+  seeking: false
+  show: false
 
 ################
 # Other
 ################
 quiet-room:
-  show: true
+  show: false
   # Room number(s)
   location: 'Cook conference room'
   notes:
@@ -486,5 +454,5 @@ public-transportation:
   show: false
 
 speaker-info-form:
-  show: true
+  show: false
   form-url: "https://forms.gle/Emqq9J3vYX4siMg98"
