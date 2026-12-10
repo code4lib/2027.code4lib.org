@@ -39,11 +39,11 @@ $gray-lighter:           $gray-200 !default; // #eee
 
 //End of gray setting
 
-$primary:                 #0f4d90; // ben franklin blue
+$primary:                 #6d001f; // maroon
 $primary-dark:            darken($primary, 10%) !default;
 $primary-light:           lighten($primary, 10%) !default;
 
-$accent:                  #f3c613; // bell-yellow
+$accent:                  #ffcc33; // gold
 $accent-dark:             darken($accent, 10%) !default;
 $accent-light:            lighten($accent, 10%);
 $accent-darker:           darken($accent, 20%);
