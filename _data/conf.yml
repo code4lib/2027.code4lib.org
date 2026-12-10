@@ -16,17 +16,17 @@ catchline:
 # Hero
 ###########################
 # Place hero image in /assets/img/theme-images/. Includes optional webp format.
-hero-image-filename: ''
-hero-image-source: ''
-hero-image-alt: ""
+hero-image-filename: 'millcity.jpg'
+hero-image-source: 'Photo courtesy of Erin Mc (https://www.flickr.com/photos/erintheredmc/)'
+hero-image-alt: "Photo of Mill City Museum and Stone Arch Bridge in Minneapolis, Minnesota."
 
 image-attributions:
  - attribution:
-   creator: ''
-   image-title: ''
-   image-url: ''
-   license-name: ''
-   license-url: ''
+   creator: 'Erin Mc'
+   image-title: 'Mill City Museum'
+   image-url: 'https://www.flickr.com/photos/erintheredmc/29347676427'
+   license-name: 'CC-BY 2.0'
+   license-url: 'https://creativecommons.org/licenses/by/2.0/deed.en'
 
 ########################
 # Program & Schedule
@@ -74,11 +74,10 @@ schedule-note:
 ####################
 
 # Short Form for location
-city-state: 'Philadelphia, PA'
-city: 'Philadelphia'
-state: 'PA'
-# TODO CMU land acknowledgement, couldn't find one, maybe link to this?
-# https://guides.library.cmu.edu/indigenous-studies
+city-state: 'Minneapolis, MN'
+city: 'Minneapolis'
+state: 'MN'
+# TODO land acknowledgement
 land-acknowledgement:
 
 venue:
