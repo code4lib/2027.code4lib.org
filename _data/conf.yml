@@ -83,17 +83,17 @@ land-acknowledgement:
 venue:
   name: TBD
   # TODO values below
-  street: 
-  postal-code: 
-  image: 
-  image_alt: 
-  image_title: 
+  street:
+  postal-code:
+  image:
+  image_alt:
+  image_title:
   note:
   hotel:
     show: false
-    name: 
-    cost: 
-    tax-rate: 
+    name:
+    cost:
+    tax-rate:
     cost-cutoff-date:
     reserved-room-block: false
     link:
@@ -101,12 +101,12 @@ venue:
     multiple-hotels-map:
     note:
     hotel-options:
-      - name: 
-        street: 
-        city-state: 
-        postal-code: 
-        phone: 
-        website: 
+      - name:
+        street:
+        city-state:
+        postal-code:
+        phone:
+        website:
         warning: Please see the registration link in your confirmation email.
 
 
@@ -167,10 +167,10 @@ slides:
 
 closed-captioning:
   # name of captioning company
-  service: 
+  service:
 #  Commenting allows the next year's crew to see what these values were.
 #   url: https://2020archive.1capapp.com/event/code4lib/
-  url: 
+  url:
 
 workshops:
   show: false
@@ -238,9 +238,9 @@ show-sponsorship-charts: false
 ###########
 
 keynote-proposals:
-  show: false
-  submission-form: 'https://wiki.code4lib.org/2027_Keynote_Speakers_Nominations'
-  end-date: '2025-10-24'
+  show: true
+  submission-form: 'https://docs.google.com/forms/d/e/1FAIpQLScD_Faftc7Ebm44br_Eptg5zEQY_0_zUfSgkAyVltTs7X7LxQ/viewform?usp=header'
+  end-date: '2026-12-23'
 
 workshop-proposals:
   show: false
@@ -338,39 +338,39 @@ morning-run:
 
 reception:
   show: false
-  venue: 
-  street: 
-  city-state: 
-  postal-code: 
-  phone: 
+  venue:
+  street:
+  city-state:
+  postal-code:
+  phone:
   image:
-  image_alt: 
-  image_title: 
+  image_alt:
+  image_title:
   contact:
   floorplans:
-  date: 
-  times: 
-  shuttle: 
-  special-notes: 
+  date:
+  times:
+  shuttle:
+  special-notes:
 
 tours:
   show: false
   date: '2025-03-12'
   time: '2PM to 5PM'
   tours:
-    - name: 
-      date: 
-      time: 
-      location: 
+    - name:
+      date:
+      time:
+      location:
       sign-up-url:
-      sign-up-button-text: 
+      sign-up-button-text:
 
 game-night:
   show: false
   date: '2027-03-03'
   time: '7PM'
-  location: 
-  description: 
+  location:
+  description:
   event-url: ''
   event-url-button-text: 'Sign Up'
 #  Commenting allows the next year's crew to see what these values were.
