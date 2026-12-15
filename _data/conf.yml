@@ -248,9 +248,9 @@ workshop-proposals:
   end-date: '2025-11-21'
 
 talk-proposals:
-  show: false
-  submission-form: 'https://forms.gle/mqYCABhthmT7hfM3A'
-  end-date: '2025-10-27'
+  show: true
+  submission-form: 'https://forms.gle/fUNrFV6hUT8XYTWQA'
+  end-date: '2027-01-15'
 
 panel-proposals:
   show: false
@@ -386,15 +386,15 @@ game-night:
 # only shows on the preconference home page template
 # includes incentives text
 volunteer-call:
-  show: false
+  show: true
   needed_committees:
     - Budget & Sponsorship
     - Scholarship
     - Workshops
 
 volunteer-committee:
-  show: false
-  url: 'https://wiki.code4lib.org/Code4Lib_2027_Conference_Committees'
+  show: true
+  url: 'https://docs.google.com/document/d/1g61Ncac2MmulD0u1FXXLHbK72Feb-NPLHyfTy5NoJu4/edit'
 
 volunteer-dutyoff:
   show: false
