@@ -1,4 +1,4 @@
-url: http://2027.code4lib.org
+url: https://2027.code4lib.org
 permalink: /:categories/:title
 exclude: [vendor]
 repository: code4lib/2027.code4lib.org
