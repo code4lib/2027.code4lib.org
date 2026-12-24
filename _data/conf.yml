@@ -238,7 +238,7 @@ show-sponsorship-charts: false
 ###########
 
 keynote-proposals:
-  show: true
+  show: false
   submission-form: 'https://docs.google.com/forms/d/e/1FAIpQLScD_Faftc7Ebm44br_Eptg5zEQY_0_zUfSgkAyVltTs7X7LxQ/viewform?usp=header'
   end-date: '2026-12-23'
 
