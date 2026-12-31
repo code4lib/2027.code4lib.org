@@ -174,8 +174,9 @@
 
             <!-- Workshops -->
             {% if site.data.conf.workshop-proposals.show %}
+                {% capture workshop-proposals-title %}{{ site.data.conf.workshop-proposals.prepost }}-Conference Workshops{% endcapture %}
                 {% include homepage/going_on_block.html
-                    title='Post-Conference Workshops'
+                    title=workshop-proposals-title
                     end-date=site.data.conf.workshop-proposals.end-date
                     url=site.data.conf.workshop-proposals.submission-form
                     url-text='Propose a workshop'
