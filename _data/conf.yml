@@ -243,9 +243,9 @@ keynote-proposals:
   end-date: '2026-12-23'
 
 workshop-proposals:
-  show: false
-  submission-form: 'https://docs.google.com/forms/d/e/1FAIpQLSf2utynFu4uNcTyhAL4JxoBt18zjS1DBcAVZ7PUgfR4VXenbg/viewform'
-  end-date: '2025-11-21'
+  show: true
+  submission-form: 'https://docs.google.com/forms/d/e/1FAIpQLSfHEBugNx7WZLSPEvLPzqeeM00OsY-L-cxE9br34Dnzc9jQrQ/viewform'
+  end-date: '2027-01-14'
 
 talk-proposals:
   show: true
