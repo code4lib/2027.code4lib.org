@@ -246,6 +246,7 @@ workshop-proposals:
   show: true
   submission-form: 'https://docs.google.com/forms/d/e/1FAIpQLSfHEBugNx7WZLSPEvLPzqeeM00OsY-L-cxE9br34Dnzc9jQrQ/viewform'
   end-date: '2027-01-14'
+  prepost: 'Pre'
 
 talk-proposals:
   show: true
